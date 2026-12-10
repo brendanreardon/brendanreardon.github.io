@@ -80,6 +80,32 @@ p::selection {
   /* Ensure text color remains readable */
 }
 
+/* Profile links on the home page, drawn as OpenMoji icons */
+.social-icon {
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+.social-icon::before {
+  content: "";
+  display: block;
+  width: 2.4rem;
+  height: 2.4rem;
+  background-color: #000000;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+}
+
+.social-icon:hover::before,
+.social-icon:focus-visible::before {
+  background-color: var(--primary-color);
+}
+
+.icon-bluesky { --icon: url("../img/openmoji-bluesky.svg"); }
+.icon-github { --icon: url("../img/openmoji-github.svg"); }
+.icon-google-scholar { --icon: url("../img/google-scholar.svg"); }
+.icon-linkedin { --icon: url("../img/openmoji-linkedin.svg"); }
+
 /* Troy outline color for icon and 404 */
 .troy-icon {
   color: #000000;

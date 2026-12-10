@@ -9,6 +9,7 @@ bundle install
 bundle exec jekyll clean
 bundle exec jekyll serve --livereload
 ```
+
 The website will be available at [http://127.0.0.1:4000](http://127.0.0.1:4000).
 
 If the port fails to close when shutting down the application, use [utils/listen.sh](utils/listen.sh) to obtain the PID value of the service and then use [utils/kill.sh](utils/kill.sh) to shut down the ports. For example:
