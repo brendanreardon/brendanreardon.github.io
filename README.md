@@ -1,4 +1,3 @@
-# My website
 This repository hosts code for [my website](https://brendanreardon.com), built with [Jekyll](https://jekyllrb.com/) and the [Minima](https://github.com/jekyll/minima) theme.
 
 ## Development
