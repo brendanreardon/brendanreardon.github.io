@@ -92,8 +92,12 @@ p::selection {
   width: 2.4rem;
   height: 2.4rem;
   background-color: #000000;
-  -webkit-mask: var(--icon) center / contain no-repeat;
-  mask: var(--icon) center / contain no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
 }
 
 .social-icon:hover::before,
@@ -101,10 +105,25 @@ p::selection {
   background-color: var(--primary-color);
 }
 
-.icon-bluesky { --icon: url("../img/openmoji-bluesky.svg"); }
-.icon-github { --icon: url("../img/openmoji-github.svg"); }
-.icon-google-scholar { --icon: url("../img/google-scholar.svg"); }
-.icon-linkedin { --icon: url("../img/openmoji-linkedin.svg"); }
+.icon-bluesky::before {
+  -webkit-mask-image: url("../img/openmoji-bluesky.svg");
+  mask-image: url("../img/openmoji-bluesky.svg");
+}
+
+.icon-github::before {
+  -webkit-mask-image: url("../img/openmoji-github.svg");
+  mask-image: url("../img/openmoji-github.svg");
+}
+
+.icon-google-scholar::before {
+  -webkit-mask-image: url("../img/google-scholar.svg");
+  mask-image: url("../img/google-scholar.svg");
+}
+
+.icon-linkedin::before {
+  -webkit-mask-image: url("../img/openmoji-linkedin.svg");
+  mask-image: url("../img/openmoji-linkedin.svg");
+}
 
 /* Troy outline color for icon and 404 */
 .troy-icon {
