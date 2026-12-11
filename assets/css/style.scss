@@ -46,6 +46,17 @@ footer a:hover {
   /* Underline on hover */
 }
 
+/* Mark links that leave the site with an arrow */
+p a[href^="http"]:not([href*="brendanreardon.com"]):not(.social-icon)::after,
+li a[href^="http"]:not([href*="brendanreardon.com"])::after,
+footer a[href^="http"]:not([href*="brendanreardon.com"])::after {
+  content: "\2197";
+  display: inline-block;
+  margin-left: 0.1em;
+  font-size: 0.8em;
+  text-decoration: none;
+}
+
 /* Hover state styles for hyperlinks in header and nav */
 .site-header a:hover,
 .site-title a:hover {
